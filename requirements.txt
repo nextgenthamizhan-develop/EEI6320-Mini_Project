@@ -1,0 +1,4 @@
+ortools>=9.8
+langgraph>=0.2
+streamlit>=1.36
+matplotlib>=3.8
